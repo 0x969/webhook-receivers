@@ -33,7 +33,7 @@ export function AttentionList({ initial }: { initial: Initial<Attention> }) {
 
   async function markHandled(item: AttentionItem) {
     if (!canMarkHandled(item.id)) {
-      setFailure({ code: 'unsupported_id', message: 'The dashboard does not accept this item id, so the item was not marked as handled.' });
+      setFailure({ code: 'unsupported_id', message: 'The dashboard does not accept this item id, so the item was not marked as handled. Mark it handled through the receiver API instead.' });
       return;
     }
     setWorking(item.id);
